@@ -598,8 +598,14 @@ ul, ol {
 
 .lunch-slide img {
   width: 100%;
-  height: auto;
+  height: 100%;
+  object-fit: cover;
   display: block;
+}
+
+.lunch-slide:first-child img {
+  height: auto;
+  object-fit: contain;
 }
 
 .lunch-note {
